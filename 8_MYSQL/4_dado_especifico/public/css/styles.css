@@ -21,6 +21,7 @@
 
 h1 {
   text-align: center;
+  margin-bottom: 1em;
 }
 
 .form {
@@ -57,4 +58,13 @@ h1 {
 
 .bold {
   font-weight: bold;
+}
+
+/* BOOK */
+#book-page {
+  padding: 2em;
+}
+
+#book-page .container {
+  text-align: center;
 }
