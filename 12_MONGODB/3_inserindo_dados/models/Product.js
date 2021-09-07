@@ -1,21 +1,21 @@
-const conn = require("../../2_criando_mvc/db/conn");
+const conn = require('../db/conn')
 
 class Product {
   constructor(name, price, description) {
-    this.name = name;
-    this.price = price;
-    this.description = description;
+    this.name = name
+    this.price = price
+    this.description = description
   }
 
   save() {
-    const product = conn.db().collection("products").insertOne({
+    const product = conn.db().collection('products').insertOne({
       name: this.name,
       price: this.price,
       description: this.description,
-    });
+    })
 
-    return product;
+    return product
   }
 }
 
-module.exports = Product;
+module.exports = Product
