@@ -34,6 +34,15 @@ class Product {
 
     return product
   }
+
+  static async removeProduct(id) {
+    await conn
+      .db()
+      .collection('products')
+      .deleteOne({ _id: ObjectId(id) })
+
+    return
+  }
 }
 
 module.exports = Product
