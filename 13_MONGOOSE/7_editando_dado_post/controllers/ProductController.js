@@ -23,7 +23,7 @@ module.exports = class ToughController {
 
     await product.save()
 
-    res.redirect('/')
+    res.redirect('/products')
   }
 
   static async getProduct(req, res) {
@@ -59,10 +59,12 @@ module.exports = class ToughController {
     const description = req.body.description
     const image = req.body.image
 
+    console.log(req.body)
+
     const product = { name, price, description, image }
 
-    await Product.updateOne({ _id: id }, { product })
+    await Product.updateOne({ _id: id }, product)
 
-    res.redirect('/')
+    res.redirect('/products')
   }
 }
